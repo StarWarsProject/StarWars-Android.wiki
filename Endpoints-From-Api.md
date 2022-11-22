@@ -1,12 +1,13 @@
 # Endpoints from "The Star Wars API" 
 # Used Endpoints
 https://swapi.dev/  
+http://private-anon-46ec88a806-starhub.apiary-mock.com/api/
 
 
 ## Movies
-**Endpoint:** https://swapi.dev/api/films/
-**Description:** Get all films resources, in this case it only gets the six movies
-**Results:**
+* **Endpoint:** https://swapi.dev/api/films/
+* **Description:** Get all films resources, in this case it only gets the six movies
+* **Results:**
   * title: String
   * episode_id: Int
   * opening_crawl: String
@@ -23,8 +24,9 @@ https://swapi.dev/
   * url: String
 
 ## Character Detail 
-**Endpoint:** http://private-anon-46ec88a806-starhub.apiary-mock.com/api/characters/name - if name has space replace it with %20
-**Description:** gets the detail of a character 
+* **Endpoint:** http://private-anon-46ec88a806-starhub.apiary-mock.com/api/characters/name - if name has space replace it with %20
+* **Description:** gets the detail of a character 
+* **data:**
   * birth: String
   * description: String
   * gender: String
@@ -35,8 +37,9 @@ https://swapi.dev/
   * species: String
 
 ## Planet Detail 
-**Endpoint:** http://private-anon-46ec88a806-starhub.apiary-mock.com/api/planets/name - if name has space replace it with %20
-**Description:** gets the detail of a planet
+* **Endpoint:** http://private-anon-46ec88a806-starhub.apiary-mock.com/api/planets/name - if name has space replace it with %20
+* **Description:** gets the detail of a planet
+* **data:**
   * characters: String
   * description: String
   * image: String
@@ -46,8 +49,9 @@ https://swapi.dev/
   * system: String
 
 ## Specie Detail 
-**Endpoint:** http://private-anon-46ec88a806-starhub.apiary-mock.com/api/species/name - if name has space replace it with %20
-**Description:** gets the detail of a specie
+* **Endpoint:** http://private-anon-46ec88a806-starhub.apiary-mock.com/api/species/name - if name has space replace it with %20
+* **Description:** gets the detail of a specie
+* **data:**
   * characters: Int
   * classification: String
   * description: String
@@ -59,9 +63,9 @@ https://swapi.dev/
 # Opcionals Endpoints
 
 ## Movie Detail
-**Endpoint:** https://swapi.dev/api/films/id/  -  The id is the count of the movies, there are 6 movies so the id is 1,2,3 until 6
-**Description:** Get the details from a film, in this case it gets the same data from the movies endpoint
-**Results:**
+* **Endpoint:** https://swapi.dev/api/films/id/  -  The id is the count of the movies, there are 6 movies so the id is 1,2,3 until 6
+* **Description:** Get the details from a film, in this case it gets the same data from the movies endpoint
+* **Results:**
   * title: String
   * episode_id: Int
   * opening_crawl: String
@@ -75,9 +79,9 @@ https://swapi.dev/
   * species: [String]
 
 ## Starship Detail
-**Endpoint:** https://swapi.dev/api/starships/id/  -  The id is the count of the starship, the id is 1,2,3 until 36
-**Description:** Get the details from a startship
-**Results:**
+* **Endpoint:** https://swapi.dev/api/starships/id/  -  The id is the count of the starship, the id is 1,2,3 until 36
+* **Description:** Get the details from a startship
+* **Results:**
   * name: String
   * model: Int
   * manufacturer: String
@@ -99,9 +103,9 @@ https://swapi.dev/
 
 
 ## Vehicle Detail
-**Endpoint:** https://swapi.dev/api/vehicles/id/  -  The id is the count of the starship, the id is 1,2,3 until 39
-**Description:** Get the details from a vehicle
-**Results:**
+* **Endpoint:** https://swapi.dev/api/vehicles/id/  -  The id is the count of the starship, the id is 1,2,3 until 39
+* **Description:** Get the details from a vehicle
+* **Results:**
   * name: String
   * model: Int
   * manufacturer: String
