@@ -1,3 +1,5 @@
 # Entity relationship for star war project
 
-![StarWarsDiagram drawio](https://user-images.githubusercontent.com/104179043/203364058-b5d6f7b0-56b6-436c-a126-07774d64ffcc.png)
+
+
+![StarWarsDiagramF drawio](https://user-images.githubusercontent.com/104179043/203410632-14ef9b61-cc46-4614-847f-72d85930756e.png)
